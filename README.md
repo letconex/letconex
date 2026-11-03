@@ -4,7 +4,7 @@
 <p><a href="https://letconex.blogspot.com">Blog letconex.blogspot.com</a></p>
 <p><a href="http://www.traduceri.pluto.ro">traduceri.pluto.ro</a></p>
 <p><a href="https://infotraduceri.wordpress.com">infotraduceri.wordpress.com</a></p>
-<p><a href="https://soloist.ai/traduceri">soloist.ai/traduceri</a></p>
+<p><a href="https://traduceri.yayasite.com">traduceri.yayasite.com</a></p>
 <p><a href="https://www.smartcat.com/marketplace/user/leon-tiberiu-cristian">Smartcat.com profile</a></p>
 <p><a href="https://linkedin.com/in/tiberiu-cristian-leon">Linkedin.com profile</a></p>
 
